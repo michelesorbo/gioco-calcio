@@ -1,6 +1,6 @@
 // Copia del gioco per giocare senza rete. `offline.ts` riempie versione ed elenco dei file a ogni build.
-const VERSION = 'ac1860fdaaa3';
-const FILES = ["assets/index-DElj2SCP.css","assets/index-hf9cIEML.js","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","./","manifest.webmanifest"];
+const VERSION = '1d3784d0a520';
+const FILES = ["assets/index-BW14iHt_.js","assets/index-DElj2SCP.css","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","./","manifest.webmanifest"];
 // Il percorso fa parte del nome: due copie del gioco sullo stesso sito non si cancellano a vicenda.
 const PREFIX = `gioco-calcio ${self.registration.scope} `;
 const CACHE = PREFIX + VERSION;
